@@ -13,3 +13,4 @@ La ventaja de usar una [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_G
 [Descargar](https://github.com/FPGAwars/icestudio/releases)<br>
 [Como instalar IceStudio (video tutorial de Obijuan)](https://youtu.be/ELQLphztOjQ?t=2m)<br>
 Si ya tenemos instalado IceStudio lo ejecutamos y ya podemos empezar a trabajar.
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/icestudio1.gif" width="440px"><br>
