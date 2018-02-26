@@ -31,3 +31,4 @@ Descargamos nuestro circuito en la placa con el menú Herramientas -->Cargar: <b
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/descarga.gif" width="440px"><br><br>
 Ya podemos probar nuestro diseño en la FPGA y comprobar que se cumple la tabla de verdad del enunciado!!!
 
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/icezum2.jpg"><br>
