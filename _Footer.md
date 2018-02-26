@@ -1,3 +1,1 @@
-Jorge Gómez Suárez
-Profesor de Tecnología
-@tecnoloxiajorge
+Jorge Gómez Suárez- Profesor de Tecnología - @tecnoloxiajorge
