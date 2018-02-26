@@ -17,3 +17,16 @@ La ventaja de usar una [FPGA](https://es.wikipedia.org/wiki/Field_Programmable_G
 [Como instalar IceStudio (video tutorial de Obijuan)](https://youtu.be/ELQLphztOjQ?t=2m)<br><br>
 Si ya tenemos instalado IceStudio lo ejecutamos y ya podemos empezar a trabajar.
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/icestudio1.gif" width="440px"><br>
+Ahora indicamos cuales serán nuestras entradas, los dos pulsadores de la placa (SW1 y SW2) y un tercero que conectamos al pin 13 (D13):<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/entradas.gif" width="440px"><br><br>
+Nuestra salida será un led, en este ejemplo el 0:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/salida.gif" width="440px"><br><br>
+Para poner las puertas lógicas navegamos por el menú Lógica --> Puerta. En este caso conectamos una puerta NOT a la entrada A y la salida de esta a una puerta AND que también va al la entrada B: <br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/AyB.gif" width="440px"><br><br>
+Ahora añadimos otra puerta AND en donde conectamos A y C:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/AyC.gif" width="440px"><br><br>
+Por último solo nos queda poner la puerta OR que une las salidas de las AND anteriores:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/OR.gif" width="440px"><br><br>
+Descargamos nuestro circuito en la placa con el menú Herramientas -->Cargar: <br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/descarga.gif" width="440px"><br>
+
