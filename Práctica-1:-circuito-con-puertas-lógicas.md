@@ -28,5 +28,6 @@ Ahora añadimos otra puerta AND en donde conectamos A y C:<br>
 Por último solo nos queda poner la puerta OR que une las salidas de las AND anteriores:<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/OR.gif" width="440px"><br><br>
 Descargamos nuestro circuito en la placa con el menú Herramientas -->Cargar: <br>
-<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/descarga.gif" width="440px"><br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica1/descarga.gif" width="440px"><br><br>
+Ya podemos probar nuestro diseño en la FPGA y comprobar que se cumple la tabla de verdad del enunciado!!!
 
