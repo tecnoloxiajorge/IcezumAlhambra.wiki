@@ -1,3 +1,3 @@
 Prácticas con IcezumAlhambra:
-* Práctica 1:[circuitos con puertas lógicas](https://github.com/tecnoloxiajorge/IcezumAlhambra/wiki/Pr%C3%A1ctica-1:-circuito-con-puertas-l%C3%B3gicas)
-* Práctica 2:[circuitos con puertas NAND](https://github.com/tecnoloxiajorge/IcezumAlhambra/wiki/Pr%C3%A1ctica-2:-circuito-con-puertas-NAND)
+* Práctica 1: [circuitos con puertas lógicas](https://github.com/tecnoloxiajorge/IcezumAlhambra/wiki/Pr%C3%A1ctica-1:-circuito-con-puertas-l%C3%B3gicas)
+* Práctica 2: [circuitos con puertas NAND](https://github.com/tecnoloxiajorge/IcezumAlhambra/wiki/Pr%C3%A1ctica-2:-circuito-con-puertas-NAND)
