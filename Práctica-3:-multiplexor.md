@@ -1,0 +1,8 @@
+## Circuito multiplexor
+Un multiplexor es un circuito combinacional digital con varias entradas y una sola salida en el que podemos seleccionar que entrada envía sus datos hacia la salida, es como un relé, un conmutador accionado indirectamente, pero en este caso digital.<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi2.png" width="360px"><br>
+En su forma más básica se compone de dos entradas de datos (A y B), una salida de datos y
+una entrada de control (selector). Cuando la entrada de control se pone a 0 lógico, la señal
+de datos A es conectada a la salida; cuando la entrada de control se pone a 1 lógico, la señal
+de datos B es la que se conecta a la salida.<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi1.png" width="360px"><br>
