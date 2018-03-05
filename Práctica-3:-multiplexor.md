@@ -9,4 +9,8 @@ de datos B es la que se conecta a la salida.<br>
 En este ejemplo es un multiplexor 2:1, es decir, tiene dos entradas y un bit de control o selector.<br>
 Con **icezum alhambra** podemos realizar este circuito de una manera muy sencilla ya que disponemos del multiplexor 2:1. Vamos a usar el pulsados SW1 y encederemos el led 0 seleccionando una entrada u otra a través del multiplexor:<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi3.png" width="360px"><br>
-Para poder usar más elementos de icestudio vamos a instalar las denominadas colecciones. Desde este [enlace](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-5:-Colecciones-en-Icestudio) podéis ver que son y como se instalan. La colección que vamos a utilizar son las creadas por Obijuan: [Academia-Jedi-HW-6](https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/Academia-Jedi-HW-6.zip)
+Para poder usar más elementos de icestudio vamos a instalar las denominadas colecciones. Desde este [enlace](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-5:-Colecciones-en-Icestudio) podéis ver que son y como se instalan. La colección que vamos a utilizar son las creadas por Obijuan: [Academia-Jedi-HW-6](https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/Academia-Jedi-HW-6.zip)<br>
+Si instalamos y cargamos esta colección ya podemos ver un nuevo elemento de nuestro menú denominado **bombeo** que nos permite generar pulsos de bits a un ritmo constante:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi4.png" width="480px"><br>
+Ya podemos sustituir en el circuito anterior nuestros bits de entrada en A y B por dos pulsos:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi5.png" width="480px"><br>
