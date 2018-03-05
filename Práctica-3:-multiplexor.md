@@ -6,3 +6,7 @@ una entrada de control (selector). Cuando la entrada de control se pone a 0 lóg
 de datos A es conectada a la salida; cuando la entrada de control se pone a 1 lógico, la señal
 de datos B es la que se conecta a la salida.<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi1.png" width="360px"><br>
+En este ejemplo es un multiplexor 2:1, es decir, tiene dos entradas y un bit de control o selector.<br>
+Con **icezum alhambra** podemos realizar este circuito de una manera muy sencilla ya que disponemos del multiplexor 2:1. Vamos a usar el pulsados SW1 y encederemos el led 0 seleccionando una entrada u otra a través del multiplexor:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi3.png" width="360px"><br>
+
