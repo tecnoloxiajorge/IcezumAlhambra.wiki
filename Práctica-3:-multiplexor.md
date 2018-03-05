@@ -14,3 +14,5 @@ Si instalamos y cargamos esta colección ya podemos ver un nuevo elemento de nue
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi4.png" width="480px"><br>
 Ya podemos sustituir en el circuito anterior nuestros bits de entrada en A y B por dos pulsos:<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi5.png" width="480px"><br>
+Al descargar el programa veremos como según pulsemos o no SW1 el led parpadeará a diferente frecuencia.El multiplexor conecta A o B que generan diferentes frecuencias de encendido y apagado:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi.gif" width="480px"><br>
