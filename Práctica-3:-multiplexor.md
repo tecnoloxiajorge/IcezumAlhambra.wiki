@@ -22,3 +22,4 @@ Ahora el reto es montar un multiplexor 4:1, en el que tenemos 4 entradas y dos b
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi8.png" width="280px"><br>
 Para ello usaremos los dos pulsadores SW1 y SW2 y cada entrada llevará un pulso diferente:<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi9.png" width="360px"><br>
+Pista: Usa dos multiplexores 2:1 y alguna puerta lógica para construir el multiplexor 4:1.
