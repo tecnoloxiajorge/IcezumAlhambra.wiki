@@ -16,3 +16,9 @@ Ya podemos sustituir en el circuito anterior nuestros bits de entrada en A y B p
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi5.png" width="480px"><br>
 Al descargar el programa veremos como según pulsemos o no SW1 el led parpadeará a diferente frecuencia.El multiplexor conecta A o B que generan diferentes frecuencias de encendido y apagado:<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi6.gif" width="360px"><br>
+**Reto**
+Ahora el reto es montar un multiplexor 4:1, en el que tenemos 4 entradas y dos bits de selección, de manera que tendría la siguiente tabla de verdad:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi7.png" width="180px">
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi8.png" width="280px"><br>
+Para ello usaremos los dos pulsadores SW1 y SW2 y cada entrada llevará un pulso diferente:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica3/multi9.png" width="360px"><br>
