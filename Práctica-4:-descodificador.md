@@ -20,7 +20,7 @@ Usaremos 4 pulsadores externos para simular las entradas que conectaremos a D13,
 Las 6 últimas combinaciones de los 4 bits de entrada no las usamos ya que solo necesitamos representar 10 digitos (del 0 al 9):<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica4/hexa.png" width="360px"><br>
 ¿Qué podemos hacer para no desaprovechar estas combinaciones?. Para aprovecharlas se utiliza el  [sistema hexadecimal](https://es.wikipedia.org/wiki/Sistema_hexadecimal) que nombra con las letras a,b,c,d,e y f los valores correspondientes a los números 10,11,12,13,14 y 15, tal y como se puede ver en la siguiente tabla:<br>
-<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica4/hexa2.png" width="360px"><br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica4/hexa2.png" width="270px"><br>
 Se puede operar con este sistema, y aunque para nosotros es complicado por la falta de costumbre, para los ordenadores y demás sistemas digitales es igual que con el sistema decimal, por lo que este sistema se usa mucho en electrónica digital.<br>
 ### Ejercicio 3
 Modifica el circuito anterior para que pueda mostrarnos la a, b, c, d, e y f que usa el sistema hexadecimal.
