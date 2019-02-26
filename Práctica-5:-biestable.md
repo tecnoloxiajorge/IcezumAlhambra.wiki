@@ -5,3 +5,5 @@ Los biestables son un tipo de circuitos secuenciales, son circuitos con memoria.
 Diseña el circuito anterior con **Icestudio** y comprueba su funcionamiento. Para ello debes descargar la colección de las creadas por Obijuan: [Academia-Jedi-HW-25](https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica5/Academia-Jedi-HW-25.zip)<br>
 El elemento a usar será el siguiente biestable:<br>
 <img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica5/set_reset.png" width="480px"><br>
+Para ello debes montar el siguiente circuito y comprobar el funcionamiento del mismo:<br>
+<img src="https://github.com/tecnoloxiajorge/IcezumAlhambra/blob/master/wiki/imagenes/practica5/pr5.png" width="480px"><br>
